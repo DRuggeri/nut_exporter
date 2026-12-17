@@ -122,8 +122,6 @@ jobs:
 
       - name: Create Dockerfile if missing
         run: |
-          test -f Dockerfile && exit 0
-
           echo "
           FROM alpine AS builder
           RUN apk --no-cache add wget ca-certificates \
